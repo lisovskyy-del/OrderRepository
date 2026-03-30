@@ -1,0 +1,16 @@
+[
+  {
+    "id": "6fa6e271-b4ed-4965-a92d-dd0d6fd3adb0",
+    "name": "Laptop",
+    "price": 1000,
+    "category": "Tech",
+    "quantity": 5
+  },
+  {
+    "id": "ce53ae42-f5f5-4634-937c-536881c2ac31",
+    "name": "Laptop",
+    "price": 1000,
+    "category": "Tech",
+    "quantity": 3
+  }
+]
